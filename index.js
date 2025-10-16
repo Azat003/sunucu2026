@@ -1,1 +1,1 @@
-console.log("hello world console.log kısmı print anlama gelir") 
+console.log("hello  console.log kısmı print anlama gelir") 
